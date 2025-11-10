@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Matrícula - Escuela Arcoíris 🌈</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📚 Formulario de Matrícula</h1>
+
+        <form id="form-matricula">
+            <div>
+                <label for="nombre">Nombre completo del estudiante </label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div>
+                <label for="cedula">Cédula o ID </label>
+                <input type="text" id="cedula" required>
+            </div>
+
+            <div>
+                <label for="fecha">Fecha de nacimiento</label>
+                <input type="date" id="fecha">
+            </div>
+
+            <div>
+                <label for="grado">Grado a matricular </label>
+                <select id="grado" required>
+                    <option value="">Seleccione...</option>
+                    <option value="1°">1°</option>
+                    <option value="2°">2°</option>
+                    <option value="3°">3°</option>
+                    <option value="4°">4°</option>
+                    <option value="5°">5°</option>
+                    <option value="6°">6°</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="encargado">Encargado/a </label>
+                <input type="text" id="encargado" required>
+            </div>
+
+            <div>
+                <label for="telefono">Teléfono de contacto </label>
+                <input type="tel" id="telefono" required>
+            </div>
+
+            <div>
+                <label for="correo">Correo </label>
+                <input type="email" id="correo">
+            </div>
+
+            <div>
+                <label>Sección </label>
+                <div class="seccion-group">
+                    <label><input type="radio" name="seccion" value="A"> A</label>
+                    <label><input type="radio" name="seccion" value="B"> B</label>
+                    <label><input type="radio" name="seccion" value="C"> C</label>
+                </div>
+            </div>
+
+            <p id="mensaje-error"></p>
+
+            <div class="botones">
+                <button type="submit" id="matricular"> Matricular</button>
+                <button type="button" id="limpiar"> Limpiar</button>
+            </div>
+        </form>
+
+        <h2>🎓 Estudiantes Matriculados</h2>
+        <table id="tabla-estudiantes">
+            <thead>
+                <tr>
+                    <th># Matrícula</th>
+                    <th>Nombre</th>
+                    <th>Cédula</th>
+                    <th>Fecha Nac.</th>
+                    <th>Grado</th>
+                    <th>Encargado</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                    <th>Sección</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
